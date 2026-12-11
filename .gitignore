@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+*.pcap
+*.pcapng
+reports/*_private*
+evidence/*
+!evidence/README.md
